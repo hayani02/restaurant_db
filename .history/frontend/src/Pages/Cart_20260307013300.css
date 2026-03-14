@@ -1,0 +1,121 @@
+/* Cart.css */
+
+/* Container عام للسلة */
+.cart-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: rgba(20, 20, 20, 0.95);
+  border-radius: 12px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* عنوان السلة */
+.cart-container h2 {
+  text-align: center;
+  color: #c6a75e;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+/* كل عنصر في السلة */
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  margin-bottom: 15px;
+  gap: 15px;
+}
+
+/* صورة المنتج */
+.cart-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* معلومات المنتج */
+.cart-info {
+  flex: 1;
+  text-align: left;
+}
+
+.cart-info h4 {
+  margin: 0 0 5px 0;
+  font-size: 18px;
+  color: #c6a75e;
+}
+
+.cart-info p {
+  margin: 0;
+  font-size: 16px;
+  color: #ddd;
+}
+
+/* أزرار التحكم + و - و Remove */
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-actions button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.cart-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+/* زر الحذف */
+.remove-btn {
+  border-color: #ff4d4d;
+  color: #ff4d4d;
+}
+
+.remove-btn:hover {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+/* عرض الكمية */
+.quantity {
+  font-weight: bold;
+  min-width: 25px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* المجموع الكلي */
+.cart-total {
+  margin-top: 25px;
+  text-align: right;
+  font-size: 24px;
+  color: #c6a75e;
+  font-weight: bold;
+}
+
+/* حالة السلة فارغة */
+.empty-cart {
+  text-align: center;
+  font-size: 18px;
+  color: #aaa;
+  padding: 50px 0;
+}

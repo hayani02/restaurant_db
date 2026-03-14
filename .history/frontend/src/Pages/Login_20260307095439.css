@@ -1,0 +1,81 @@
+/* Container عام */
+.login-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  background-color: #141414;
+  border-radius: 10px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  box-shadow: 0 0 15px rgba(198, 167, 94, 0.2);
+  font-family: "Arial", sans-serif;
+  color: #fff;
+}
+
+/* العنوان */
+.login-container h2 {
+  text-align: center;
+  color: #c6a75e;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  font-size: 28px;
+}
+
+.login-container input {
+  width: 85%;
+  display: block;
+  margin: 0 auto 18px auto;
+  padding: 12px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  background-color: #111;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+/* عند التركيز */
+.login-container input:focus {
+  border-color: #c6a75e;
+  box-shadow: 0 0 8px rgba(198, 167, 94, 0.5);
+}
+
+/* زر الدخول */
+.login-container button {
+  width: 85%;
+  display: block;
+  margin: 10px auto 0 auto;
+  padding: 12px;
+  background: linear-gradient(135deg, #c6a75e, #e0c27a);
+  border: none;
+  color: #111;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.login-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(198, 167, 94, 0.4);
+}
+
+/* Links إضافية (مثلاً Register) */
+.login-container .extra-links {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-container .extra-links a {
+  color: #c6a75e;
+  text-decoration: underline;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+.login-container .extra-links a:hover {
+  color: #fff;
+}

@@ -1,0 +1,293 @@
+/* ==========================
+   Menu.css الأصلي
+========================== */
+
+/* Container عام للقائمة */
+.menu-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  text-align: center;
+}
+
+/* عنوان القائمة */
+.menu-title {
+  font-size: 32px;
+  color: #c6a75e;
+  margin-bottom: 25px;
+}
+
+/* ==========================
+   بطاقات الأصناف (أكبر + النص تحت)
+========================== */
+
+.category-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  width: 260px;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.category-card:hover {
+  transform: scale(1.07);
+}
+
+/* إزالة الخلفية السوداء */
+.category-card .overlay {
+  background: transparent;
+  position: static;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.category-card h3 {
+  color: #c6a75e;
+  margin-top: 10px;
+  font-size: 18px;
+  background-color: rgba(0, 0, 0, 0.7);
+  width: 100%;
+  text-align: center;
+  padding: 10px 0 12px 0;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+/* أزرار الفلترة */
+.filter-buttons {
+  margin-bottom: 15px;
+}
+
+.filter-buttons button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.filter-buttons button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+/* شبكة المنتجات */
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* بطاقة المنتج */
+.menu-card {
+  background-color: #111;
+  border-radius: 10px;
+  padding: 12px;
+  width: 200px;
+  text-align: center;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  box-shadow: 0 0 10px rgba(198, 167, 94, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  /* الإضافة: حركة بسيطة عند الضغط أو المرور */
+  transition: transform 0.15s ease-in-out;
+}
+
+.menu-card:hover,
+.menu-card:active {
+  transform: scale(1.05);
+}
+
+/* صورة المنتج */
+.menu-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* اسم المنتج */
+.menu-card h3 {
+  margin: 5px 0 0 0;
+  color: #c6a75e;
+  font-size: 18px;
+}
+
+/* وصف المنتج */
+.menu-card p {
+  font-size: 14px;
+  margin: 2px 0;
+  color: #ddd;
+}
+
+/* السعر */
+.menu-card .price {
+  font-weight: bold;
+  color: #c6a75e;
+  margin: 5px 0;
+}
+
+/* أزرار إضافة للسلة وحذف */
+.menu-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+.menu-actions button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+.delete-btn:hover {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+/* قسم المهملات */
+.menu-grid button {
+  font-size: 14px;
+}
+
+/* Container مع الخلفية */
+.menu-container {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 12px;
+}
+
+/* الخلفية تغطي كل الصفحة */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("/images/halabi.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* ==========================
+   إضافة CSS للسلة (Cart)
+========================== */
+
+/* الحاوية العامة للسلة */
+.cart-container {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: #111;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  box-shadow: 0 0 10px rgba(198, 167, 94, 0.1);
+}
+
+/* عنوان السلة */
+.cart-container h2 {
+  color: #c6a75e;
+  margin-bottom: 15px;
+}
+
+/* كل منتج في السلة */
+.cart-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(198, 167, 94, 0.2);
+}
+
+/* أزرار التحكم في السلة */
+.cart-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+.cart-actions button {
+  padding: 5px 10px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+/* زر حذف */
+.remove-btn {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+.remove-btn:hover {
+  background-color: #ff1a1a;
+}
+
+/* عرض الكمية */
+.quantity {
+  font-weight: bold;
+  color: #c6a75e;
+}
+
+/* إجمالي السعر */
+.cart-total {
+  font-weight: bold;
+  color: #c6a75e;
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+/* حالة السلة فارغة */
+.empty-cart {
+  font-style: italic;
+  color: #ddd;
+  margin: 10px 0;
+}

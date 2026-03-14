@@ -1,0 +1,19 @@
+# استخدم Node.js LTS
+FROM node:20
+
+WORKDIR /app
+
+# نسخ ملفات package.json و package-lock.json
+COPY package*.json ./
+
+# تثبيت الحزم
+RUN npm install
+
+# نسخ باقي ملفات المشروع
+COPY . .
+
+# كشف بورت الـ Vite
+EXPOSE 5173
+
+# أمر تشغيل الـ frontend
+CMD ["npm", "run", "dev"]

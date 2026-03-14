@@ -1,0 +1,177 @@
+/* ==========================
+   Menu.css المعدل
+========================== */
+
+/* Container عام للقائمة */
+.menu-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5); /* خلفية شفافة سوداء لتوضيح النص */
+  border-radius: 12px;
+}
+
+/* عنوان القائمة */
+.menu-title {
+  font-size: 32px;
+  color: #c6a75e;
+  margin-bottom: 25px;
+}
+
+/* ==========================
+   بطاقات الأصناف - عرض صف أفقي دائم
+========================== */
+
+.category-cards {
+  display: flex;
+  justify-content: center; /* توسيط الصف */
+  gap: 30px; /* المسافة بين البطاقات */
+  flex-wrap: wrap; /* يسمح بالالتفاف على الشاشات الصغيرة */
+  margin-bottom: 40px;
+}
+
+.category-card {
+  flex: 1 1 250px; /* تجعل كل بطاقة تتوسع بشكل متساوي */
+  max-width: 260px; /* الحد الأقصى للعرض */
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.category-card:hover {
+  transform: scale(1.07);
+}
+
+/* الغلاف الأسود أسفل البطاقة */
+.category-card .overlay {
+  background-color: rgba(0, 0, 0, 0.6); /* مستطيل أسود شفاف */
+  width: 100%; /* يغطي كامل عرض البطاقة */
+  text-align: center;
+  padding: 10px 0; /* ارتفاع مناسب */
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.category-card .overlay h3 {
+  margin: 0;
+  color: #c6a75e;
+  font-size: 18px;
+}
+
+/* ==========================
+   شبكة المنتجات
+========================== */
+.menu-grid {
+  display: flex;
+  flex-wrap: wrap; /* يضع المنتجات بجانب بعض */
+  gap: 20px;
+  justify-content: center;
+}
+
+/* بطاقة المنتج */
+.menu-card {
+  background-color: #111;
+  border-radius: 10px;
+  padding: 12px;
+  width: 200px;
+  text-align: center;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  box-shadow: 0 0 10px rgba(198, 167, 94, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.15s ease-in-out;
+}
+
+.menu-card:hover,
+.menu-card:active {
+  transform: scale(1.05);
+}
+
+/* صورة المنتج */
+.menu-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* اسم المنتج */
+.menu-card h3 {
+  margin: 5px 0 0 0;
+  color: #c6a75e;
+  font-size: 18px;
+}
+
+/* وصف المنتج */
+.menu-card p {
+  font-size: 14px;
+  margin: 2px 0;
+  color: #ddd;
+}
+
+/* السعر */
+.menu-card .price {
+  font-weight: bold;
+  color: #c6a75e;
+  margin: 5px 0;
+}
+
+/* أزرار إضافة للسلة وحذف */
+.menu-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 5px;
+}
+
+.menu-actions button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+.delete-btn:hover {
+  background: #ff4d4d;
+  color: #fff;
+}
+
+/* الخلفية تغطي كامل الشاشة */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("/images/halabi.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  width: 100%;
+  color: #fff;
+}

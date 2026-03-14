@@ -1,0 +1,182 @@
+/* عام للموقع */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+  background-color: #111; /* خلفية داكنة فاخرة */
+  color: #fff;
+}
+
+/* روابط النص */
+a {
+  color: #c6a75e;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #fff;
+}
+
+/* Main container */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #c6a75e;
+  letter-spacing: 1px;
+}
+
+p {
+  line-height: 1.7;
+  color: #ccc;
+}
+
+/* Buttons */
+button {
+  padding: 8px 16px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #c6a75e;
+  color: #111;
+}
+
+/* Form Inputs */
+input,
+select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  background-color: #141414;
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 10px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #c6a75e;
+}
+
+/* Container utility */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Section utility */
+.section {
+  margin-bottom: 40px;
+}
+
+/* Tables (for admin or dashboard) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #333;
+  text-align: left;
+}
+
+th {
+  background-color: #222;
+  color: #c6a75e;
+}
+
+tr:nth-child(even) {
+  background-color: #1a1a1a;
+}
+
+/* Alerts (optional) */
+.alert {
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.alert-success {
+  background-color: #2ecc71;
+  color: #111;
+}
+
+.alert-error {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  background-color: #111;
+  color: #aaa;
+  padding: 30px 20px;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+
+/* Header navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  background-color: #111;
+  padding: 20px;
+  border-bottom: 1px solid #333;
+  flex-wrap: wrap;
+}
+
+nav a {
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+nav button {
+  border: 1px solid #e74c3c;
+  color: #e74c3c;
+  background: transparent;
+}
+
+nav button:hover {
+  background: #e74c3c;
+  color: #fff;
+}
+
+/* Responsive Utility */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .container {
+    padding: 10px;
+  }
+}

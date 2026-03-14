@@ -1,0 +1,144 @@
+/* الحاوية العامة */
+.menu-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: rgba(17, 17, 17, 0.95);
+  border-radius: 12px;
+  color: #fff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* العناوين */
+.menu-title,
+.cart-container h2 {
+  font-size: 28px;
+  color: #c6a75e;
+  margin-bottom: 20px;
+}
+
+/* أزرار الفلترة */
+.filter-buttons {
+  margin-bottom: 20px;
+}
+.filter-buttons button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.filter-buttons button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+/* شبكة المنتجات */
+.menu-grid {
+  display: flex;
+  flex-direction: column; /* عمودي */
+  gap: 12px;
+  align-items: center;
+}
+
+/* بطاقة المنتج */
+.menu-card {
+  background-color: #111;
+  border-radius: 10px;
+  padding: 12px;
+  width: 100%;
+  text-align: center;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  box-shadow: 0 0 10px rgba(198, 167, 94, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* السعر */
+.price {
+  font-weight: bold;
+  color: #c6a75e;
+}
+
+/* أزرار المنتج */
+.menu-actions button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.menu-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+/* سلة المنتجات */
+.cart-container {
+  margin-top: 40px;
+}
+
+/* كل عنصر في السلة */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 15px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  border-radius: 10px;
+  background-color: #111;
+  margin-bottom: 10px;
+  flex-direction: column;
+}
+
+/* أزرار التحكم في السلة */
+.cart-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 5px;
+}
+.cart-actions button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.cart-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+.remove-btn {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+.remove-btn:hover {
+  background-color: #ff1a1a;
+}
+
+/* عرض الكمية */
+.quantity {
+  font-weight: bold;
+  color: #c6a75e;
+}
+
+/* إجمالي السعر */
+.cart-total {
+  font-weight: bold;
+  color: #c6a75e;
+  margin-top: 15px;
+  font-size: 20px;
+}

@@ -1,0 +1,30 @@
+.add-to-cart-btn {
+  padding: 8px 15px;
+  background-color: transparent;
+  color: #c6a75e;
+  border: 1px solid #c6a75e;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #c6a75e;
+  color: #111;
+  transform: scale(1.05);
+}
+
+.toast-notification {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  z-index: 1000;
+  font-size: 14px;
+  opacity: 0.95;
+  transition: all 0.3s ease;
+}

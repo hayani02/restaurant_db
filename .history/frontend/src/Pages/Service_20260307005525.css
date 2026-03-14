@@ -1,0 +1,67 @@
+/* Container عام للخدمات */
+.services-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background-color: #141414;
+  border-radius: 12px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  box-shadow: 0 0 20px rgba(198, 167, 94, 0.2);
+}
+
+/* عنوان الصفحة */
+.services-container h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #c6a75e;
+  margin-bottom: 30px;
+}
+
+/* قائمة الخدمات */
+.services-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* كل خدمة */
+.services-container li {
+  background-color: #111;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  box-shadow: 0 0 10px rgba(198, 167, 94, 0.1);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.services-container li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(198, 167, 94, 0.3);
+}
+
+/* اسم الخدمة */
+.services-container li h3 {
+  margin: 0 0 8px 0;
+  color: #c6a75e;
+  font-size: 20px;
+}
+
+/* وصف الخدمة */
+.services-container li p {
+  margin: 0;
+  font-size: 14px;
+  color: #ddd;
+  line-height: 1.5;
+}
+
+/* حالة عدم وجود خدمات */
+.services-container p {
+  text-align: center;
+  font-size: 18px;
+  color: #aaa;
+}

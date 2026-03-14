@@ -1,0 +1,94 @@
+/* ===== LUXURY HEADER ===== */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+
+  padding: 20px 40px;
+
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(198, 167, 94, 0.2);
+  font-family: "Playfair Display", serif;
+}
+
+/* Gold subtle line effect */
+nav::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 20%;
+  width: 60%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #c6a75e, transparent);
+}
+
+/* Links */
+nav a {
+  text-decoration: none;
+  color: #ddd;
+  font-size: 15px;
+  letter-spacing: 1px;
+  position: relative;
+  transition: 0.4s ease;
+}
+
+/* Underline animation */
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 1px;
+  background: #c6a75e;
+  transition: 0.4s ease;
+}
+
+nav a:hover {
+  color: #c6a75e;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Admin link special style */
+nav a[href="/admin"] {
+  color: #c6a75e;
+  font-weight: 600;
+}
+
+/* Logout Button */
+nav button {
+  background: transparent;
+  border: 1px solid #c6a75e;
+  color: #c6a75e;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+nav button:hover {
+  background: #c6a75e;
+  color: #000;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+  }
+}

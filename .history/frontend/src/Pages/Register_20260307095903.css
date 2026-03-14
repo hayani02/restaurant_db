@@ -1,0 +1,78 @@
+/* Container */
+.register-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  background-color: #141414;
+  border-radius: 10px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  box-shadow: 0 0 15px rgba(198, 167, 94, 0.2);
+  font-family: "Arial", sans-serif;
+  color: #fff;
+}
+
+/* Title */
+.register-container h2 {
+  text-align: center;
+  color: #c6a75e;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  font-size: 28px;
+}
+
+/* Inputs */
+.register-container input {
+  width: 80%;
+  padding: 12px;
+  margin: 0 auto 15px auto;
+  display: block;
+  border-radius: 5px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  background-color: #111;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.register-container input:focus {
+  border-color: #c6a75e;
+}
+
+/* Register Button */
+.register-container button {
+  width: 80%;
+  padding: 12px;
+  margin: 0 auto;
+  display: block;
+  background-color: transparent;
+  border: 1px solid #c6a75e;
+  color: #c6a75e;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-container button:hover {
+  background-color: #c6a75e;
+  color: #111;
+}
+
+/* Extra Links */
+.register-container .extra-links {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.register-container .extra-links a {
+  color: #c6a75e;
+  text-decoration: underline;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+.register-container .extra-links a:hover {
+  color: #fff;
+}

@@ -1,0 +1,41 @@
+import { useEffect, useState } from "react";
+import { apiRequest } from "../api";
+
+function Services() {
+  const [services, setServices] = useState([]);
+
+  // جلب الخدمات من الباك إند
+  const fetchServices = async () => {
+    try {
+      const data = await apiRequest({ endpoint: "/services" });
+      setServices(data);
+    } catch (err) {
+      console.error(err);
+      alert("Failed to load services");
+    }
+  };
+
+  useEffect(() => {
+    fetchServices();
+  }, []);
+
+  return (
+    <div>
+      <h2>Our Services</h2>
+      {services.length === 0 ? (
+        <p>No services available</p>
+      ) : (
+        <ul>
+          {services.map((service) => (
+            <li key={service.id}>
+              <h3>{service.name}</h3>
+              <p>{service.description}</p>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+export default Services;

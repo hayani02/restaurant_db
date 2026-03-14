@@ -1,0 +1,19 @@
+# ./Dockerfile أو ./backend/Dockerfile إذا عندك مجلد backend
+FROM node:20
+
+WORKDIR /app
+
+# نسخ ملفات package.json و package-lock.json
+COPY package*.json ./
+
+# تثبيت الحزم
+RUN npm install
+
+# نسخ باقي الملفات
+COPY . .
+
+# كشف البورت
+EXPOSE 3000
+
+# تشغيل الملف الرئيسي الصحيح
+CMD ["node", "index.js"]  

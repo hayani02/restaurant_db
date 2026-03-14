@@ -1,0 +1,150 @@
+/* الحاوية العامة */
+.menu-container {
+  width: 95%;
+  max-width: 1200px;
+  margin: 50px auto;
+  font-family: "Arial", sans-serif;
+}
+
+/* عنوان القائمة */
+.menu-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* بطاقات الفئات */
+.category-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.category-card {
+  width: 250px;
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+.category-card .overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  border-radius: 0 0 15px 15px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.category-card .overlay h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* أزرار العودة */
+.filter-buttons {
+  margin-bottom: 20px;
+}
+
+.filter-buttons button {
+  padding: 8px 15px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter-buttons button:hover {
+  background-color: #115293;
+}
+
+/* شبكة المنتجات */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* بطاقة كل منتج */
+.menu-card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.menu-card h3 {
+  margin: 0 0 5px;
+  color: #333;
+}
+
+.menu-card p {
+  margin: 5px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.price {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* أزرار المنتجات */
+.menu-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.menu-actions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.menu-actions button:hover {
+  opacity: 0.85;
+}
+
+.menu-actions .delete-btn {
+  background-color: #e53935;
+  color: white;
+}
+
+.menu-actions button:not(.delete-btn) {
+  background-color: #1976d2;
+  color: white;
+}

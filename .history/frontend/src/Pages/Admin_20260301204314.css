@@ -1,0 +1,93 @@
+.admin-container {
+  padding: 40px;
+  background-color: #111;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.admin-title {
+  text-align: center;
+  color: #d4af37;
+  margin-bottom: 30px;
+}
+
+.admin-denied {
+  text-align: center;
+  margin-top: 100px;
+  color: red;
+}
+
+.admin-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.admin-form input,
+.admin-form select {
+  padding: 10px;
+  border: 1px solid #333;
+  background-color: #222;
+  color: #fff;
+  border-radius: 4px;
+  flex: 1 1 200px;
+}
+
+.admin-form input:focus,
+.admin-form select:focus {
+  outline: none;
+  border-color: #d4af37;
+}
+
+.add-btn {
+  background-color: #d4af37;
+  color: #111;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  border-radius: 4px;
+}
+
+.add-btn:hover {
+  background-color: #b8962e;
+}
+
+.products-list {
+  display: grid;
+  gap: 20px;
+}
+
+.product-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.product-card h3 {
+  margin: 0;
+  color: #d4af37;
+}
+
+.delete-btn {
+  background-color: crimson;
+  border: none;
+  padding: 8px 15px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}

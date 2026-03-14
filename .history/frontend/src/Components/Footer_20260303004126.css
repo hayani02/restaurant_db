@@ -1,0 +1,130 @@
+/* ===== LUXURY FIVE STAR FOOTER ===== */
+
+.footer {
+  position: relative;
+  margin-top: 50px;
+  padding-top: 70px;
+  background: radial-gradient(circle at top, #1c1c1c, #0a0a0a 70%);
+  color: #e5e5e5;
+  font-family: "Playfair Display", serif;
+  overflow: hidden;
+}
+
+/* Gold top glow line */
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 15%;
+  width: 70%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #c6a75e, transparent);
+  box-shadow: 0 0 15px #c6a75e;
+}
+
+/* Subtle gold overlay effect */
+.footer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(198, 167, 94, 0.05),
+    transparent
+  );
+  pointer-events: none;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Titles */
+.footer-section h3 {
+  font-size: 26px;
+  letter-spacing: 2px;
+  color: #c6a75e;
+}
+
+.footer-section h4 {
+  font-size: 18px;
+  color: #c6a75e;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* Text */
+.footer-section p {
+  font-family: "Segoe UI", sans-serif;
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Links */
+.footer-link {
+  font-family: "Segoe UI", sans-serif;
+  color: #bbb;
+  text-decoration: none;
+  font-size: 14px;
+  position: relative;
+  transition: 0.4s ease;
+}
+
+.footer-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 1px;
+  background: #c6a75e;
+  transition: 0.4s ease;
+}
+
+.footer-link:hover {
+  color: #c6a75e;
+}
+
+.footer-link:hover::after {
+  width: 100%;
+}
+
+/* Bottom area */
+.footer-bottom {
+  text-align: center;
+  margin-top: 50px;
+  padding: 25px;
+  border-top: 1px solid rgba(198, 167, 94, 0.2);
+  font-size: 13px;
+  font-family: "Segoe UI", sans-serif;
+  color: #777;
+  background: #0b0b0b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-section {
+    align-items: center;
+  }
+}

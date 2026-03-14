@@ -1,0 +1,79 @@
+.menu-container {
+  max-width: 1200px;
+  margin: 100px auto;
+  padding: 20px;
+  color: #eee;
+  text-align: center;
+}
+
+.menu-title {
+  font-size: 32px;
+  color: #c6a75e;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  padding: 8px 18px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  cursor: pointer;
+  transition: 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.filter-buttons button:hover {
+  background: #c6a75e;
+  color: #000;
+}
+
+.filter-buttons .active {
+  background: #c6a75e;
+  color: #000;
+}
+
+/* Products Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.menu-card {
+  background: #141414;
+  padding: 20px;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  transition: 0.3s ease;
+}
+
+.menu-card:hover {
+  border-color: #c6a75e;
+  transform: translateY(-5px);
+}
+
+.menu-card h3 {
+  color: #c6a75e;
+  margin-bottom: 10px;
+}
+
+.menu-card p {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.menu-card span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #fff;
+}

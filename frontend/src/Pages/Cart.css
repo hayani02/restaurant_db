@@ -1,0 +1,122 @@
+/* الحاوية الرئيسية للقائمة أو السلة */
+.menu-container,
+.cart-container {
+  max-width: 600px; /* تصغير عرض الحاوية */
+  margin: 50px auto; /* يضعها بالوسط */
+  padding: 20px;
+  background-color: rgba(17, 17, 17, 0.95); /* شبه شفاف */
+  border-radius: 12px;
+  text-align: center; /* كل النصوص بالوسط */
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* عنوان القائمة أو السلة */
+.menu-title,
+.cart-container h2 {
+  font-size: 28px;
+  color: #c6a75e;
+  margin-bottom: 20px;
+}
+
+/* حالة السلة فارغة */
+.empty-cart {
+  font-style: italic;
+  color: #ddd;
+  margin: 20px 0;
+}
+
+/* كل منتج كصف */
+.cart-item,
+.menu-card {
+  display: flex;
+  justify-content: center; /* وسط المنتج بالصف */
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 12px;
+  padding: 10px 15px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  border-radius: 10px;
+  background-color: #111;
+  text-align: center;
+}
+
+.cart-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+/* معلومات المنتج (النص فقط) */
+.cart-info,
+.menu-card h3,
+.menu-card p {
+  text-align: center;
+  margin: 0;
+  color: #fff;
+}
+
+/* السعر */
+.price {
+  font-weight: bold;
+  color: #c6a75e;
+  margin: 5px 0;
+}
+
+/* أزرار التحكم */
+.cart-actions,
+.menu-actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.cart-actions button,
+.menu-actions button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cart-actions button:hover,
+.menu-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+/* زر الحذف */
+.remove-btn,
+.delete-btn {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+.remove-btn:hover,
+.delete-btn:hover {
+  background-color: #ff1a1a;
+}
+.checkout-btn {
+  padding: 8px 16px;
+  margin-top: 15px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #c6a75e;
+  color: #111;
+}
+.cart-container ~ footer {
+  display: none;
+}

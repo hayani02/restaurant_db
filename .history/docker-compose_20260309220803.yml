@@ -1,0 +1,25 @@
+backend:
+  build: .
+  container_name: restaurant_backend
+  ports:
+    - "3000:3000"
+  environment:
+    PORT: 3000
+    PGHOST: db
+    PGUSER: postgres
+    PGPASSWORD: 0000
+    PGDATABASE: restaurant_db
+    PGPORT: 5432
+    JWT_SECRET: mysecretkey
+  depends_on:
+    - db
+
+frontend:
+  build: ./frontend
+  container_name: restaurant_frontend
+  ports:
+    - "5173:5173"
+  environment:
+    HOST: 0.0.0.0
+  depends_on:
+    - backend

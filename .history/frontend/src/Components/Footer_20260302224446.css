@@ -1,0 +1,106 @@
+.footer {
+  background: linear-gradient(180deg, #0f0f0f, #1a1a1a);
+  color: #eee;
+  margin-top: 80px;
+  padding-top: 50px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #d4af37, transparent);
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+  min-width: 220px;
+}
+
+.footer-section h3 {
+  font-size: 22px;
+  color: #d4af37;
+  letter-spacing: 1px;
+}
+
+.footer-section h4 {
+  color: #d4af37;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.footer-section p {
+  color: #bbb;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.footer-link:hover {
+  color: #d4af37;
+  transform: translateX(6px);
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #2a2a2a;
+  padding: 20px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #888;
+  background-color: #0d0d0d;
+}
+
+/* Social Icons (اختياري لو حاب تضيفهم) */
+.footer-social {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.footer-social a {
+  color: #bbb;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  color: #d4af37;
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .footer-section {
+    align-items: center;
+  }
+}

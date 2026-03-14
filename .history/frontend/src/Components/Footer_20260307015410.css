@@ -1,0 +1,30 @@
+/* تجعل الصفحة تأخذ كل ارتفاع الشاشة */
+body,
+html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* الحاوية الرئيسية تغطي كل الصفحة */
+.main-container {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* محتوى الصفحة يتمدد ليترك footer في الأسفل */
+.content {
+  flex: 1;
+}
+
+/* تعديل الـ footer */
+.footer {
+  position: relative; /* يبقى نسبي بالنسبة لمكانه */
+  margin-top: 0; /* نزيل المسافة الفارغة العلوية */
+  padding: 40px 30px;
+  background: radial-gradient(circle at top, #1c1c1c, #0a0a0a 70%);
+  color: #e5e5e5;
+  font-family: "Playfair Display", serif;
+  overflow: hidden;
+}

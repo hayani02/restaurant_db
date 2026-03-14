@@ -1,0 +1,28 @@
+import { Routes, Route } from "react-router-dom";
+import Header from "./Components/Header";
+import Menu from "./Pages/Menu";
+import Login from "./Pages/Login";
+import Register from "./Pages/Register";
+import Admin from "./Pages/Admin";
+import About from "./Pages/About";
+import Cart from "./Pages/Cart";
+import Services from "./Pages/Services";
+
+function App() {
+  return (
+    <>
+      <Header />
+      <Routes>
+        <Route path="/menu" element={<Menu />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/admin" element={<Admin />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/cart" element={<Cart />} />
+        <Route path="/services" element={<Service />} />
+      </Routes>
+    </>
+  );
+}
+
+export default App;

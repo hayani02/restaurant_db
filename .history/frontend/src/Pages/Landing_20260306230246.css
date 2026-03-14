@@ -1,0 +1,12 @@
+/* صفحة البداية */
+.landing-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* ملء كامل الشاشة */
+  background: #141414; /* نفس لون المشروع */
+  color: #c6a75e; /* اللون الذهبي */
+  font-family: Arial, sans-serif;
+  font-size: 32px;
+  text-align: center;
+}

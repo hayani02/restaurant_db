@@ -1,0 +1,103 @@
+import { useEffect, useState } from "react";
+import { apiRequest } from "../api";
+import "./Admin.css";
+
+function Admin() {
+  const user = JSON.parse(localStorage.getItem("user"));
+  const [products, setProducts] = useState([]);
+  const [form, setForm] = useState({
+    name: "",
+    description: "",
+    price: "",
+    stock: "",
+    type: "main",
+  });
+
+  if (!user || user.role !== "admin")
+    return <h2 className="admin-denied">Access Denied</h2>;
+
+  const fetchProducts = async () => {
+    const data = await apiRequest({ endpoint: "/products" });
+    setProducts(data);
+  };
+
+  useEffect(() => {
+    fetchProducts();
+  }, []);
+
+  const addProduct = async () => {
+    await apiRequest({
+      endpoint: "/products",
+      method: "POST",
+      auth: true,
+      body: {
+        ...form,
+        price: Number(form.price),
+        stock: Number(form.stock),
+      },
+    });
+    alert("Product added");
+    fetchProducts();
+  };
+
+  const deleteProduct = async (id) => {
+    await apiRequest({
+      endpoint: `/products/${id}`,
+      method: "DELETE",
+      auth: true,
+    });
+    alert("Product deleted");
+    fetchProducts();
+  };
+
+  return (
+    <div className="admin-container">
+      <h2 className="admin-title">Admin Panel</h2>
+
+      <div className="admin-form">
+        <input
+          placeholder="Name"
+          onChange={(e) => setForm({ ...form, name: e.target.value })}
+        />
+        <input
+          placeholder="Description"
+          onChange={(e) => setForm({ ...form, description: e.target.value })}
+        />
+        <input
+          placeholder="Price"
+          onChange={(e) => setForm({ ...form, price: e.target.value })}
+        />
+        <input
+          placeholder="Stock"
+          onChange={(e) => setForm({ ...form, stock: e.target.value })}
+        />
+
+        <select onChange={(e) => setForm({ ...form, type: e.target.value })}>
+          <option value="main">Main</option>
+          <option value="appetizer">Appetizer</option>
+          <option value="drink">Drink</option>
+        </select>
+
+        <button className="add-btn" onClick={addProduct}>
+          Add Product
+        </button>
+      </div>
+
+      <div className="products-list">
+        {products.map((p) => (
+          <div className="product-card" key={p.id}>
+            <div>
+              <h3>{p.name}</h3>
+              <p>{p.price} €</p>
+            </div>
+            <button className="delete-btn" onClick={() => deleteProduct(p.id)}>
+              Delete
+            </button>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default Admin;

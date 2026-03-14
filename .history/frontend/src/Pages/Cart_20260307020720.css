@@ -1,0 +1,121 @@
+/* حاوية السلة */
+.cart-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: rgba(17, 17, 17, 0.9); /* شبه شفاف ليتناسب مع الخلفية */
+  border-radius: 12px;
+  text-align: center;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* عنوان السلة */
+.cart-container h2 {
+  font-size: 32px;
+  color: #c6a75e;
+  margin-bottom: 25px;
+}
+
+/* حالة السلة فارغة */
+.empty-cart {
+  font-style: italic;
+  color: #ddd;
+  margin: 20px 0;
+}
+
+/* شبكة المنتجات داخل السلة */
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  border-radius: 10px;
+  background-color: #111;
+  box-shadow: 0 0 10px rgba(198, 167, 94, 0.1);
+  transition: transform 0.2s;
+}
+
+.cart-item:hover {
+  transform: translateY(-3px);
+}
+
+/* صورة المنتج */
+.cart-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* معلومات المنتج */
+.cart-info {
+  flex: 1;
+  text-align: left;
+}
+
+.cart-info h4 {
+  margin: 0 0 5px 0;
+  color: #c6a75e;
+}
+
+.cart-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* أزرار التحكم في الكمية والحذف */
+.cart-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-actions button {
+  padding: 6px 12px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+/* زر الحذف */
+.remove-btn {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+.remove-btn:hover {
+  background-color: #ff1a1a;
+  color: #fff;
+}
+
+/* عرض الكمية */
+.quantity {
+  min-width: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: #c6a75e;
+}
+
+/* إجمالي السعر */
+.cart-total {
+  text-align: right;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #c6a75e;
+}

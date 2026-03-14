@@ -1,0 +1,27 @@
+/// <reference types="vitest" />
+import React from "react";
+import { render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { describe, test, expect } from "vitest";
+import Login from "../Login.jsx"; // عدل path حسب موقعك
+
+describe("Login Component", () => {
+  test("renders inputs and button", () => {
+    render(<Login />);
+    expect(screen.getByPlaceholderText(/email/i)).toBeInTheDocument();
+    expect(screen.getByPlaceholderText(/password/i)).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /login/i })).toBeInTheDocument();
+  });
+
+  test("user can type in inputs", async () => {
+    render(<Login />);
+    const emailInput = screen.getByPlaceholderText(/email/i);
+    const passwordInput = screen.getByPlaceholderText(/password/i);
+
+    await userEvent.type(emailInput, "admin@example.com");
+    await userEvent.type(passwordInput, "123456");
+
+    expect(emailInput.value).toBe("admin@example.com");
+    expect(passwordInput.value).toBe("123456");
+  });
+});

@@ -1,0 +1,37 @@
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url("/images/halabi.png"); /* نفس الخلفية */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #c6a75e; /* لون النص الأساسي */
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.landing-container h1 {
+  font-size: 48px;
+  background-color: rgba(0, 0, 0, 0.5); /* صندوق خلف النص */
+  padding: 20px 40px;
+  border-radius: 12px;
+  color: #c6a75e;
+  box-shadow: 0 0 20px rgba(198, 167, 94, 0.4);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* تأثير FadeIn للنص */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

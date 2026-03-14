@@ -1,0 +1,70 @@
+/* Layout العام للصفحة */
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 20px;
+  background-color: #fdf6e3;
+  font-family: "Arial", sans-serif;
+}
+
+/* Card مشترك بين Login و Register */
+.auth-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* العناوين */
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs مشتركة */
+.auth-card input {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* أزرار */
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  background-color: #f28c28;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.auth-card button:hover {
+  background-color: #d26c1f;
+}
+
+/* روابط مثل "Register" أو "Login" */
+.auth-card .link {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.9em;
+}
+
+.auth-card .link a {
+  color: #f28c28;
+  text-decoration: none;
+}
+
+.auth-card .link a:hover {
+  text-decoration: underline;
+}

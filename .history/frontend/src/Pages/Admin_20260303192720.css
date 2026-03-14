@@ -1,0 +1,175 @@
+/* ===== LUXURY ADMIN PANEL ===== */
+
+.admin-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 25px;
+  color: #eee;
+  font-family: "Playfair Display", serif;
+  display: flex;
+  gap: 20px; /* مسافة أصغر بين المنتجات والسلة */
+}
+
+/* Title */
+.admin-title {
+  width: 100%;
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #c6a75e;
+  letter-spacing: 1.5px;
+}
+
+/* Form Section */
+.admin-form {
+  background: rgba(20, 20, 20, 0.95);
+  padding: 20px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  border-radius: 6px;
+  margin-bottom: 25px;
+  display: grid;
+  gap: 10px;
+}
+
+.admin-form input,
+.admin-form select {
+  padding: 8px 10px;
+  background: #111;
+  border: 1px solid #333;
+  color: #ddd;
+  font-size: 13px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.admin-form input:focus,
+.admin-form select:focus {
+  border-color: #c6a75e;
+}
+
+/* Buttons */
+.admin-btn {
+  padding: 8px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  cursor: pointer;
+  transition: 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.admin-btn:hover {
+  background: #c6a75e;
+  color: #000;
+}
+
+/* Products Grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+  flex: 2;
+}
+
+.product-card {
+  background: #141414;
+  padding: 15px;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  border-color: #c6a75e;
+  transform: translateY(-3px);
+}
+
+.product-name {
+  font-size: 16px;
+  color: #c6a75e;
+  margin-bottom: 6px;
+}
+
+.product-price {
+  font-family: "Segoe UI", sans-serif;
+  color: #bbb;
+  margin-bottom: 10px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: 1px solid #8b0000;
+  color: #ff4d4d;
+  padding: 5px 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-size: 12px;
+}
+
+.delete-btn:hover {
+  background: #8b0000;
+  color: #fff;
+}
+
+/* ===== TRASH SECTION ===== */
+
+.trash-container {
+  flex: 1;
+  background: rgba(25, 25, 25, 0.95);
+  padding: 15px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  border-radius: 6px;
+  height: fit-content;
+}
+
+.trash-container h3 {
+  text-align: center;
+  color: #c6a75e;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.trash-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 8px;
+  border-bottom: 1px solid rgba(198, 167, 94, 0.15);
+  font-size: 13px;
+  color: #ddd;
+}
+
+.trash-item button {
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  padding: 3px 6px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.trash-item button:hover {
+  background: #c6a75e;
+  color: #000;
+}
+
+/* Access denied */
+.access-denied {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 24px;
+  color: #8b0000;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .admin-container {
+    flex-direction: column;
+  }
+
+  .products-grid,
+  .trash-container {
+    width: 100%;
+  }
+}

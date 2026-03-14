@@ -1,0 +1,113 @@
+/* Container عام للسلة */
+.cart-container {
+  max-width: 400px; /* أصغر لتكون مثل طلبات مطعم */
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #141414;
+  border-radius: 12px;
+  border: 1px solid rgba(198, 167, 94, 0.3);
+  box-shadow: 0 0 20px rgba(198, 167, 94, 0.2);
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center; /* كل العناصر في الوسط */
+}
+
+/* العنوان */
+.cart-container h2 {
+  margin-bottom: 20px;
+  color: #c6a75e;
+  font-size: 28px;
+}
+
+/* كل عنصر في السلة */
+.cart-item {
+  display: flex;
+  flex-direction: column; /* الصور فوق، النص أسفل */
+  align-items: center;
+  gap: 8px;
+  background: #111;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(198, 167, 94, 0.2);
+  margin-bottom: 12px;
+}
+
+/* صورة المنتج */
+.cart-image {
+  width: 50px; /* صورة صغيرة */
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* معلومات المنتج */
+.cart-info h4 {
+  margin: 5px 0 0 0;
+  color: #c6a75e;
+  font-size: 16px;
+}
+
+.cart-info p {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* أزرار التحكم */
+.cart-actions {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 5px;
+}
+
+.cart-actions button {
+  padding: 5px 10px;
+  border: 1px solid #c6a75e;
+  background: transparent;
+  color: #c6a75e;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.cart-actions button:hover {
+  background: #c6a75e;
+  color: #111;
+}
+
+/* زر الحذف */
+.remove-btn {
+  border-color: #ff4d4d;
+  color: #ff4d4d;
+}
+
+.remove-btn:hover {
+  background: #ff4d4d;
+  color: white;
+}
+
+/* عرض الكمية */
+.quantity {
+  font-weight: bold;
+  min-width: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* المجموع الكلي */
+.cart-total {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #c6a75e;
+  font-weight: bold;
+}
+
+/* حالة السلة فارغة */
+.empty-cart {
+  text-align: center;
+  font-size: 16px;
+  color: #aaa;
+}
